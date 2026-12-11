@@ -1,0 +1,12 @@
+**/__pycache__
+*.pyc
+.git
+.github
+terraform
+tests
+screenshots
+diagrams
+*.md
+!README.md
+.venv
+.pytest_cache
